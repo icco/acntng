@@ -13,7 +13,7 @@ COPY . .
 RUN go build -ldflags="-s -w" -o /server .
 
 # Final stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source=https://github.com/icco/acntng
 LABEL org.opencontainers.image.description="what to change next month, from every paycheck and charge in lunch money"
